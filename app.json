@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Pips in Blue AI",
+    "slug": "pips-in-blue-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#07111F"
+    },
+    "android": {
+      "package": "com.pipsinblue.ai"
+    },
+    "ios": {
+      "bundleIdentifier": "com.pipsinblue.ai"
+    }
+  }
+}
