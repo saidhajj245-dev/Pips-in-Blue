@@ -1,0 +1,24 @@
+name: Mobile app checks
+
+on:
+  push:
+    branches:
+      - develop/mobile-app-foundation
+  pull_request:
+    branches:
+      - develop/mobile-app-foundation
+
+jobs:
+  typecheck:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install dependencies
+        run: npm install
+      - name: Check TypeScript
+        run: npm run typecheck
