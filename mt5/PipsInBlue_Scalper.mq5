@@ -97,7 +97,11 @@ bool ReadSignal(bool &buySignal, bool &sellSignal, double &atrValue)
 {
    buySignal = false;
    sellSignal = false;
-   double fast[3], slow[3], rsi[3], atr[3];
+   double fast[], slow[], rsi[], atr[];
+   ArrayResize(fast, 3);
+   ArrayResize(slow, 3);
+   ArrayResize(rsi, 3);
+   ArrayResize(atr, 3);
    ArraySetAsSeries(fast, true);
    ArraySetAsSeries(slow, true);
    ArraySetAsSeries(rsi, true);
